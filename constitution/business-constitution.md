@@ -2,7 +2,7 @@
 
 **The single source of truth for pricing logic, contract principles, licensing framework, definitions, and open questions.**
 
-*Version 1.0 · June 3, 2026 · Author: Isaac Rodriguez · Location: Los Angeles / Southern California*
+*Version 1.0 · June 3, 2026 · Author: Isaac Tucker-Rasbury · Location: Los Angeles / Southern California*
 
 This document is intended to serve as a constitutional reference — for the photographer, for future AI agents working on ITR Photography systems, and for any collaborator who needs to understand the pricing and business logic behind this practice. It is structured so that both humans and machines can parse it clearly.
 
