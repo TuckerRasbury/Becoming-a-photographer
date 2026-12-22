@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1464 850" font-family="Inter, Helvetica, Arial, sans-serif" role="img"><title>ITR Photography: one person, three seats</title><desc>Seven stages run left to right across three rows: Chief of Staff, Creative Director and Maker. Monthly clients loop from Review back to Direct.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs><rect width="1464" height="850" fill="#fff"/><g transform="translate(24 120)">
+<text x="0" y="-66" font-size="36" font-weight="700" fill="#222" text-anchor="start">ITR Photography: one person, three seats</text>
+<text x="0" y="-9" font-size="16" font-weight="700" fill="#3C3489" text-anchor="start">Chief of Staff: time, word, reps</text>
+<rect x="0" y="0" width="1416" height="132" rx="10" fill="#fafafa" stroke="#ccc"/>
+<text x="0" y="171" font-size="16" font-weight="700" fill="#0C447C" text-anchor="start">Creative Director: what and why</text>
+<rect x="0" y="180" width="1416" height="132" rx="10" fill="#fafafa" stroke="#ccc"/>
+<text x="0" y="351" font-size="16" font-weight="700" fill="#712B13" text-anchor="start">Maker: shoot and edit</text>
+<rect x="0" y="360" width="1416" height="132" rx="10" fill="#fafafa" stroke="#ccc"/>
+<path d="M176 66H308V202" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)" />
+<path d="M376 246H438" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)" />
+<path d="M576 246H708V110" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)" />
+<path d="M776 66H908V202" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)" />
+<path d="M976 246H1108V382" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)" />
+<path d="M1176 426H1308V110" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)" />
+<path d="M1240 66H950V202" fill="none" stroke="#333" stroke-width="1.6" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<text x="1095" y="56" font-size="14" font-weight="400" fill="#333" text-anchor="middle">monthly clients loop</text>
+<rect x="40" y="24" width="136" height="84" rx="10" fill="#E3DDF8" stroke="#3C3489"/>
+<text x="108" y="51" font-size="16" font-weight="700" fill="#3C3489" text-anchor="middle">0 Place</text>
+<text x="108" y="72" font-size="15" font-weight="400" fill="#3C3489" text-anchor="middle">What gets</text>
+<text x="108" y="91" font-size="15" font-weight="400" fill="#3C3489" text-anchor="middle">the hours</text>
+<rect x="240" y="204" width="136" height="84" rx="10" fill="#DCEBFA" stroke="#0C447C"/>
+<text x="308" y="231" font-size="16" font-weight="700" fill="#0C447C" text-anchor="middle">1 Read</text>
+<text x="308" y="252" font-size="15" font-weight="400" fill="#0C447C" text-anchor="middle">The person,</text>
+<text x="308" y="271" font-size="15" font-weight="400" fill="#0C447C" text-anchor="middle">the need</text>
+<rect x="440" y="204" width="136" height="84" rx="10" fill="#DCEBFA" stroke="#0C447C"/>
+<text x="508" y="231" font-size="16" font-weight="700" fill="#0C447C" text-anchor="middle">2 Price, pitch</text>
+<text x="508" y="252" font-size="15" font-weight="400" fill="#0C447C" text-anchor="middle">One-page</text>
+<text x="508" y="271" font-size="15" font-weight="400" fill="#0C447C" text-anchor="middle">quote</text>
+<rect x="640" y="24" width="136" height="84" rx="10" fill="#E3DDF8" stroke="#3C3489"/>
+<text x="708" y="51" font-size="16" font-weight="700" fill="#3C3489" text-anchor="middle">3 Lock it in</text>
+<text x="708" y="72" font-size="15" font-weight="400" fill="#3C3489" text-anchor="middle">Signed, with</text>
+<text x="708" y="91" font-size="15" font-weight="400" fill="#3C3489" text-anchor="middle">a due date</text>
+<rect x="840" y="204" width="136" height="84" rx="10" fill="#DCEBFA" stroke="#0C447C"/>
+<text x="908" y="231" font-size="16" font-weight="700" fill="#0C447C" text-anchor="middle">4 Direct</text>
+<text x="908" y="252" font-size="15" font-weight="400" fill="#0C447C" text-anchor="middle">Look settled</text>
+<text x="908" y="271" font-size="15" font-weight="400" fill="#0C447C" text-anchor="middle">early</text>
+<rect x="1040" y="384" width="136" height="84" rx="10" fill="#FCE3D0" stroke="#712B13"/>
+<text x="1108" y="411" font-size="16" font-weight="700" fill="#712B13" text-anchor="middle">5 Make</text>
+<text x="1108" y="432" font-size="15" font-weight="400" fill="#712B13" text-anchor="middle">Shoot, edit,</text>
+<text x="1108" y="451" font-size="15" font-weight="400" fill="#712B13" text-anchor="middle">deliver</text>
+<rect x="1240" y="24" width="136" height="84" rx="10" fill="#E3DDF8" stroke="#3C3489"/>
+<text x="1308" y="51" font-size="16" font-weight="700" fill="#3C3489" text-anchor="middle">6 Review</text>
+<text x="1308" y="72" font-size="15" font-weight="400" fill="#3C3489" text-anchor="middle">Numbers,</text>
+<text x="1308" y="91" font-size="15" font-weight="400" fill="#3C3489" text-anchor="middle">new rules</text>
+<rect x="0" y="516" width="1416" height="44" fill="#eee"/>
+<text x="708" y="543" font-size="16" font-weight="400" fill="#222" text-anchor="middle"><tspan font-weight="700">The 100</tspan> runs under everything: one count, one focus per outing, two lines logged after</text>
+<text x="0" y="612" font-size="22" font-weight="700" fill="#222" text-anchor="start">Every week, four lines</text>
+<text x="0" y="642" font-size="16" font-weight="400" fill="#222" text-anchor="start">• What's due</text>
+<text x="0" y="666" font-size="16" font-weight="400" fill="#222" text-anchor="start">• Next outing and its focus</text>
+<text x="0" y="690" font-size="16" font-weight="400" fill="#222" text-anchor="start">• One person to contact</text>
+<text x="0" y="714" font-size="16" font-weight="400" fill="#222" text-anchor="start">• One thing to say no to</text>
+<text x="480" y="612" font-size="22" font-weight="700" fill="#222" text-anchor="start">Rules that hold the line</text>
+<text x="480" y="642" font-size="16" font-weight="400" fill="#222" text-anchor="start">• Every deliverable has a written due date</text>
+<text x="480" y="666" font-size="16" font-weight="400" fill="#222" text-anchor="start">• Buy time before agreeing to a change</text>
+<text x="480" y="690" font-size="16" font-weight="400" fill="#222" text-anchor="start">• Never promise anything under 48 hours</text>
+<text x="480" y="714" font-size="16" font-weight="400" fill="#222" text-anchor="start">• Playbooks come from real jobs, not ahead of them</text>
+<text x="976" y="612" font-size="22" font-weight="700" fill="#222" text-anchor="start">Open questions</text>
+<text x="976" y="642" font-size="16" font-weight="400" fill="#222" text-anchor="start">• Does an outing count if nothing gets posted?</text>
+<text x="976" y="666" font-size="16" font-weight="400" fill="#222" text-anchor="start">• Do performers, like DJs, become a fifth client type?</text>
+</g></svg>

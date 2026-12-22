@@ -21,6 +21,7 @@ Step-by-step operational guides:
 
 | File | Covers |
 |------|--------|
+| `00-three-seats.md` | Diagram: which seat (Chief of Staff, Creative Director, Maker) owns each stage |
 | `01-client-intake.md` | First contact → qualification → proposal → booking |
 | `02-pre-production.md` | Track B only: creative brief → scout → shot list → logistics |
 | `03-shoot-day.md` | Equipment checklist → arrival → shooting → wrap |
