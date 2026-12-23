@@ -2,7 +2,7 @@
 
 *The appendix. Books, media, people, links and gear worth keeping track of.*
 
-**To add something:** put a new row in the section it fits. A title is enough. The link and the note can come later.
+**To add something:** put it in the section it fits, as an MLA citation, in alphabetical order, with a line on why it's here. A title is enough to start. Gear goes in the table at the end.
 
 - [Books](#books)
 - [Film, video & audio](#film-video--audio)
@@ -14,25 +14,24 @@
 
 ## Books
 
-| Title | Author | Status | Why it's here |
-|-------|--------|--------|---------------|
-| [The New Black Vanguard: Photography Between Art and Fashion](https://aperture.org/shop/the-new-black-vanguard) (Aperture, 2019) | Antwaun Sargent | Reading | |
+- Sargent, Antwaun. *The New Black Vanguard: Photography Between Art and Fashion*. Aperture, 2019. [aperture.org/shop/the-new-black-vanguard](https://aperture.org/shop/the-new-black-vanguard).
+  - **Status:** Reading
+
 
 ## Film, video & audio
 
 Documentaries, films, YouTube, podcasts, music.
 
-| Title | By | Type | Why it's here |
-|-------|----|------|---------------|
-| [577: The Only 5 Types of Videos You Should Make in 2027](https://podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080) (Dec 22, 2026) | The Think Media Podcast | Podcast episode | I've built the systems and tried the mediums and platforms. Now I need an idea of what actually lands, for my photography videos and my analytics engineering videos. His stuff scales, and he teaches other people how to scale, so I want to take his 2027 thinking seriously. |
+- "The Only 5 Types of Videos You Should Make in 2027." *The Think Media Podcast*, episode 577, 22 Dec. 2026. *Apple Podcasts*, [podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080](https://podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080).
+  - **Why it's here:** I've built the systems and tried the mediums and platforms. Now I need an idea of what actually lands, for my photography videos and my analytics engineering videos. His stuff scales, and he teaches other people how to scale, so I want to take his 2027 thinking seriously.
+
 
 ## Articles & links
 
 Essays, tutorials, portfolios, websites.
 
-| Link | Topic | Why it's here |
-|------|-------|---------------|
-| | | |
+*Nothing here yet.*
+
 
 ## People to study
 
