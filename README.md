@@ -66,3 +66,17 @@ What's not yet addressed (audience/strategic layer):
 | Kit fee | $75–$100 |
 | Editing & delivery | $400 flat |
 | Producer fee | 50% of day rate |
+
+---
+
+## Appendix: Library
+
+The running bibliography lives in [`library.md`](library.md).
+
+| Section | What goes there |
+|---------|-----------------|
+| [Books](library.md#books) | Titles read, reading, or wanted |
+| [Film, video & audio](library.md#film-video--audio) | Documentaries, films, YouTube, podcasts, music |
+| [Articles & links](library.md#articles--links) | Essays, tutorials, portfolios, websites |
+| [People to study](library.md#people-to-study) | Writers, artists and storytellers behind the work |
+| [Gear wish list](library.md#gear-wish-list) | Equipment wanted, with links |

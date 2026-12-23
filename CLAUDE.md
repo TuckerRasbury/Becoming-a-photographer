@@ -33,6 +33,7 @@ strategy/             Audience-building, discovery, editorial path, sustainabili
 workflows/            Step-by-step operational guides for each phase of a project
 templates/            Contract, proposal, brief, and invoice stubs (to be built)
 open-questions.md     Tracker for all unresolved decisions from the constitution
+library.md            Appendix: books, media, links, people, gear wish list
 ```
 
 ## Identity Constraints
