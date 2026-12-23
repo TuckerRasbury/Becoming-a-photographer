@@ -24,7 +24,7 @@ Documentaries, films, YouTube, podcasts, music.
 
 | Title | By | Type | Why it's here |
 |-------|----|------|---------------|
-| [577: The Only 5 Types of Videos You Should Make in 2027](https://podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080) (Dec 22, 2026) | The Think Media Podcast | Podcast episode | |
+| [577: The Only 5 Types of Videos You Should Make in 2027](https://podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080) (Dec 22, 2026) | The Think Media Podcast | Podcast episode | I've built the systems and tried the mediums and platforms. Now I need an idea of what actually lands, for my photography videos and my analytics engineering videos. His stuff scales, and he teaches other people how to scale, so I want to take his 2027 thinking seriously. |
 
 ## Articles & links
 
