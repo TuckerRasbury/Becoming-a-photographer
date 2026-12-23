@@ -22,8 +22,15 @@
 
 Documentaries, films, YouTube, podcasts, music.
 
-- "The Only 5 Types of Videos You Should Make in 2027." *The Think Media Podcast*, episode 577, 22 Dec. 2026. *Apple Podcasts*, [podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080](https://podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080).
+- "The Only 5 Types of Videos You Should Make in 2027." *The Think Media Podcast*, hosted by Sean Cannell, episode 577, Think Media, 22 Dec. 2026. *Apple Podcasts*, [podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080](https://podcasts.apple.com/us/podcast/the-think-media-podcast/id1492533163?i=1000808848080).
   - **Why it's here:** I've built the systems and tried the mediums and platforms. Now I need an idea of what actually lands, for my photography videos and my analytics engineering videos. His stuff scales, and he teaches other people how to scale, so I want to take his 2027 thinking seriously.
+  - **The five types:**
+    1. Problem-solving
+    2. Learning and understanding
+    3. Fresh updates
+    4. Identity and experience
+    5. Story and curiosity
+  - **The lesson:** Not every method will work for my channels or my clients, but one of them likely does. Picking one for a reason, and then trying it, is well worth the time and the risk.
 
 
 ## Articles & links
