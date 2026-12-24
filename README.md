@@ -34,6 +34,9 @@ Step-by-step operational guides:
 ### `templates/`
 Stub for contract templates, creative briefs, and proposal formats. To be built as open questions Q6–Q14 are resolved.
 
+### `proposals/`
+Past proposals, kept as a reference for scoping and pricing new work. See [`proposals/README.md`](proposals/README.md) before adding one.
+
 ### `CLAUDE.md`
 Instructions for AI agents working in this repo. References the constitution as the authoritative source.
 
