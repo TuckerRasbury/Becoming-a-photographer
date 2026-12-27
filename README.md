@@ -16,6 +16,9 @@ The single source of truth. Pricing, licensing framework, contract principles, d
 ### `strategy/audience-and-sustainability.md`
 The strategic layer — audience-building orientation, theory of discovery (Instagram vs. portfolio site), the two-audience model (professional vs. community), the editorial/press path for documentary photographers, sustainability framework, and the guiding question about the role of photography in Isaac's life. Read this before making investment decisions.
 
+### `2027-goals.md`
+Goals for 2027: client work, personal work, style, craft, and gear.
+
 ### `workflows/`
 Step-by-step operational guides:
 
