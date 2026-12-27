@@ -21,6 +21,11 @@
 - [ ] Learn how to mood board, then do it a lot more, so I can serve as my own creative director.
 - [ ] Lean on more visual references for video, not only for graphic design.
 
+## Brand guides
+
+- [ ] Put together a brand guide for my photographer persona.
+- [ ] Put together a brand guide for my data analytics engineer persona.
+
 ## Craft: planning and finishing
 
 - [ ] Get better at shot listing.
