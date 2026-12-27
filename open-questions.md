@@ -23,6 +23,9 @@ Check off each question when it's resolved and update the constitution according
 - [ ] **Q5 — Copyright registration**
   US Copyright Office batch registration (~$65) unlocks statutory damages if someone infringes. Worth doing once you have a body of work. When is the right time?
 
+- [ ] **Q24 — Paid ads and usage for business packages**
+  The packages in `strategy/business-packages.md` cover a business's own pages and website. What does it cost when they want to run the work as an ad? Work out: where it runs, for how long, in what area, and whether the ad runs from my account or theirs. Then add it to the packages. Related: Q3.
+
 ---
 
 ## Contracts

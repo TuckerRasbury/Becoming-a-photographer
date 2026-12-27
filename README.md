@@ -16,6 +16,9 @@ The single source of truth. Pricing, licensing framework, contract principles, d
 ### `strategy/audience-and-sustainability.md`
 The strategic layer — audience-building orientation, theory of discovery (Instagram vs. portfolio site), the two-audience model (professional vs. community), the editorial/press path for documentary photographers, sustainability framework, and the guiding question about the role of photography in Isaac's life. Read this before making investment decisions.
 
+### `strategy/business-packages.md`
+The anchor for business packages: The Facelift, The Month, and The Month, Posted. Start here for any new business package or proposal.
+
 ### `2027-goals.md`
 Goals for 2027: client work, personal work, style, craft, and gear.
 
@@ -32,7 +35,7 @@ Step-by-step operational guides:
 | `05-invoicing.md` | Pricing quick-reference and invoice math |
 
 ### `open-questions.md`
-23 unresolved decisions — from Adobe subscription tier to contract clause language to community rate criteria to the role of photography in Isaac's life. Check these off as decisions are made.
+24 questions — from Adobe subscription tier to contract clause language to community rate criteria to the role of photography in Isaac's life. Check these off as decisions are made.
 
 ### `templates/`
 Stub for contract templates, creative briefs, and proposal formats. To be built as open questions Q6–Q14 are resolved.

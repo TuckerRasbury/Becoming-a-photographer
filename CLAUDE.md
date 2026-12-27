@@ -11,6 +11,8 @@ This repository belongs to Isaac Rodriguez / ITR Photography. It documents the b
 - Advising on platform or gear investment decisions
 - Suggesting shoot cadence or scheduling
 
+**`strategy/business-packages.md`** is the anchor for local business packages. Start from it when building a business package or proposal, and size custom work up or down from there. Its package prices are all-inclusive: do not add the kit or editing fee on top. Paid ads and wider usage are not priced yet (Q24).
+
 Key rules from the constitution that apply to all AI work here:
 
 - All pricing derives from the **$200/hr base hourly rate**
