@@ -1,22 +1,34 @@
 # Business Packages
 
-*December 26, 2026. **Anchor:** start here when building any future business package or proposal. Custom work goes up or down from these three.*
+*Updated December 28, 2026. **Anchor:** start here when building any future business package or proposal. Custom work goes up or down from these.*
 
 For local businesses: barbershops, salons, flower shops, gyms, dress shops, restaurants.
 
-| Package | Price | What they get | Who posts |
+| Package | Price | Who it's for | What they get |
 |---|---|---|---|
-| **The Facelift** | $675, one time | 3 pinned posts (1 video, 2 carousels), 10 edited photos, and a cleaned-up bio, links and highlights. One visit. | They do |
-| **The Month** | $1,050 a month | One shoot day, 6 finished posts (2 videos, 4 designed posts), 5 edited photos, and a content calendar with captions. | They do |
-| **The Month, Posted** | $1,200 a month | Everything in The Month, plus scheduling, posting and versions for Stories. | I do |
+| **The Starter** | $650 a month | A small shop getting going | 1 shoot, 2 short videos, 4 designed posts, 5 edited photos, and a planning call |
+| **The Full Month** | $1,000 a month | A business ready to grow | 1 full shoot day, 4 short videos, 8 designed posts, 10 edited photos, a planning call, a mood board, and one clear goal for the month |
 
-The Facelift price is introductory.
+The client posts. The Full Month is double the content for $350 more.
+
+## Add-ons
+
+Quoted per shop. Prices aren't set yet.
+
+- **Competitor research:** what works for shops like theirs
+- **Content pillars + formats:** what to post, and why
+- **Posting:** I handle it for them
+- **Paid ads + wider usage:** quoted separately
+
+## One-time work
+
+One-time shoots are quoted per shop. **The Facelift** is the one to pitch in person: 3 pinned posts (1 video, 2 carousels), 10 edited photos, and a cleaned-up bio, links and highlights, in one visit.
 
 ## How they connect
 
-1. **Fix the page.** The Facelift gives a visitor a clear first look: who they are, what they offer, and proof from a customer.
-2. **Keep it alive.** The Month adds new work on a steady schedule.
-3. **Take it off their hands.** The Month, Posted covers the posting too.
+1. **Fix the page.** The Facelift gives a visitor a clear first look.
+2. **Keep it alive.** The Starter adds new work every month.
+3. **Grow it.** The Full Month doubles the content and adds direction.
 
 ## How to use the anchor
 
@@ -35,4 +47,4 @@ RAW files are never delivered, and copyright stays with me.
 
 ## Next to add: ads and usage
 
-**Not priced yet.** Paid ads and wider usage come after these three packages, as an add-on. Until they're priced (Q24 in [`open-questions.md`](../open-questions.md)), any ad use is quoted separately and written into the contract before signing.
+**Not priced yet.** Paid ads and wider usage are an add-on to these packages. Until they're priced (Q24 in [`open-questions.md`](../open-questions.md)), any ad use is quoted separately and written into the contract before signing.

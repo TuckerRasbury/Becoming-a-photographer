@@ -17,7 +17,7 @@ The single source of truth. Pricing, licensing framework, contract principles, d
 The strategic layer — audience-building orientation, theory of discovery (Instagram vs. portfolio site), the two-audience model (professional vs. community), the editorial/press path for documentary photographers, sustainability framework, and the guiding question about the role of photography in Isaac's life. Read this before making investment decisions.
 
 ### `strategy/business-packages.md`
-The anchor for business packages: The Facelift, The Month, and The Month, Posted. Start here for any new business package or proposal.
+The anchor for business packages: The Starter and The Full Month, plus add-ons. Start here for any new business package or proposal.
 
 ### `2027-goals.md`
 Goals for 2027: client work, personal work, style, craft, and gear.
