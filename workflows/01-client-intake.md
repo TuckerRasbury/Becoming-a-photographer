@@ -8,7 +8,7 @@
 
 Inquiries come through the portfolio site contact form (or direct referral). Respond within 24 hours.
 
-Gather the following on first contact or via the pre-shoot questionnaire (Q14 — OPEN):
+Gather the following on first contact or via the pre-shoot questionnaire (Q14 — OPEN; draft in [`templates/brand-intake.md`](../templates/brand-intake.md)):
 
 - [ ] Event type (portrait, event, commercial, documentary)
 - [ ] Date, time, and location

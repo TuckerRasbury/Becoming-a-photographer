@@ -38,7 +38,7 @@ Step-by-step operational guides:
 24 questions — from Adobe subscription tier to contract clause language to community rate criteria to the role of photography in Isaac's life. Check these off as decisions are made.
 
 ### `templates/`
-Stub for contract templates, creative briefs, and proposal formats. To be built as open questions Q6–Q14 are resolved.
+Stub for contract templates, creative briefs, and proposal formats. To be built as open questions Q6–Q14 are resolved. [`brand-intake.md`](templates/brand-intake.md) is a draft of the brand questions and client intake form.
 
 ### `CLAUDE.md`
 Instructions for AI agents working in this repo. References the constitution as the authoritative source.
