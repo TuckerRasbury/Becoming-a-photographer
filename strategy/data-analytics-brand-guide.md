@@ -37,7 +37,7 @@ At least one definition, table or document, with its source visible. If the defi
 
 ## Look
 - **Colors:** teal, tan, white
-- **Type:** Arboreto for titles; IBM Plex Sans for tables and captions (suggested)
+- **Type:** Aboreto for titles; IBM Plex Sans for tables and captions (suggested)
 - **Camera:** bookshelf for talking, overhead on the grid mat (signature), over the shoulder for demos
 
 ## Sound
