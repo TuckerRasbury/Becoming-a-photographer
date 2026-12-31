@@ -36,6 +36,7 @@ Step-by-step operational guides:
 | `03-shoot-day.md` | Equipment checklist → arrival → shooting → wrap |
 | `04-post-production.md` | Backup → cull → edit → deliver → revisions |
 | `05-invoicing.md` | Pricing quick-reference and invoice math |
+| `06-short-form-script.md` | Script structure for short-form video: hook → rehooks → CTA |
 
 ### `open-questions.md`
 24 questions — from Adobe subscription tier to contract clause language to community rate criteria to the role of photography in Isaac's life. Check these off as decisions are made.
