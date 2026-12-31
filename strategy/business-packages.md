@@ -1,15 +1,15 @@
 # Business Packages
 
-*Updated December 28, 2026. **Anchor:** start here when building any future business package or proposal. Custom work goes up or down from these.*
+*Updated December 31, 2026. **Anchor:** start here when building any future business package or proposal. Custom work goes up or down from these.*
 
 For local businesses: barbershops, salons, flower shops, gyms, dress shops, restaurants.
 
 | Package | Price | Who it's for | What they get |
 |---|---|---|---|
-| **The Starter** | $650 a month | A small shop getting going | 1 shoot, 2 short videos, 4 designed posts, 5 edited photos, and a planning call |
-| **The Full Month** | $1,000 a month | A business ready to grow | 1 full shoot day, 4 short videos, 8 designed posts, 10 edited photos, a planning call, a mood board, and one clear goal for the month |
+| **The Starter** | $650 a month | A small shop getting going | 1 shoot (1 to 2 hours), 2 short videos, 4 designed posts, 5 edited photos, and a planning call |
+| **The Full Month** | $1,000 a month | A business ready to grow | 1 shoot (1 to 2 hours), 4 short videos, 8 designed posts, 10 edited photos, a planning call, a mood board, and one clear goal for the month |
 
-These are 2027 intro prices. The client posts. The Full Month is double the content for $350 more.
+These are 2027 intro prices. More shoot time costs extra. The client posts. The Full Month is double the content for $350 more.
 
 ## Add-ons
 

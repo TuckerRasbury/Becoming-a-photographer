@@ -22,6 +22,9 @@ The anchor for business packages: The Starter and The Full Month, plus add-ons. 
 ### `strategy/data-analytics-brand-guide.md`
 Draft brand guide for Data Analytics with ITR, kept separate from the photography brand.
 
+### `strategy/photo-brand-voice.md`
+How ITR Photography sounds: like texting a friend back who asked about photos.
+
 ### `2027-goals.md`
 Goals for 2027: client work, personal work, style, craft, and gear.
 
