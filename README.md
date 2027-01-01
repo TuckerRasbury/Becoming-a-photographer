@@ -93,3 +93,7 @@ The running bibliography lives in [`library.md`](library.md).
 | [Articles & links](library.md#articles--links) | Essays, tutorials, portfolios, websites |
 | [People to study](library.md#people-to-study) | Writers, artists and storytellers behind the work |
 | [Gear wish list](library.md#gear-wish-list) | Equipment wanted, with links |
+
+## Hook & question bank
+
+Post and FAQ ideas live in [`content/question-bank.md`](content/question-bank.md).
