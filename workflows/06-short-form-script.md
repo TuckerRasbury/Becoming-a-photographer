@@ -41,3 +41,18 @@ The "what it does" notes and length guide are my working adaptation, not the cre
     CTA:
 
 Review: after a few videos, check views, saves and shares, and cut blocks that don't earn their time.
+
+## One long video, many cuts
+
+From @juliabroome (Instagram). Reference: [screenshot](../references/juliabroome-multiplatform.jpg).
+Use when a long YouTube video already exists. The source films 10–20 minutes.
+
+| From the long video | Goes to |
+|---------------------|---------|
+| 30-sec clip | TikTok |
+| 7–15 sec of audio under other footage | TikTok |
+| 30-sec clip | Instagram, then shared to Threads |
+| Two 15-sec clips | Instagram Stories, pointing to the video |
+| One quoted line | Threads |
+
+My adaptation (untested): with 4–6 hours a week, start with one 30-sec clip and one quoted line. Script each clip with the blocks above.
