@@ -19,6 +19,9 @@ The strategic layer — audience-building orientation, theory of discovery (Inst
 ### `strategy/business-packages.md`
 The anchor for business packages: The Starter and The Full Month, plus add-ons. Start here for any new business package or proposal.
 
+### `strategy/brand-questions.md`
+Blank worksheet of brand questions, for ITR Photography and for clients.
+
 ### `strategy/data-analytics-brand-guide.md`
 Draft brand guide for Data Analytics with ITR, kept separate from the photography brand.
 
