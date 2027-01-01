@@ -43,6 +43,7 @@ One-time shoots are quoted per shop. **The Facelift** is the one to pitch in per
 - One year to put the work to new uses on those pages. After that, any new use needs my okay. Anything already posted can stay up.
 - Flyers, menus, other print and paid ads aren't included. They're quoted separately.
 - Two revision rounds
+- Monthly packages: a check-in once a month on both organic and paid ad work
 - 50% down before work starts
 
 RAW files are never delivered, and copyright stays with me.
