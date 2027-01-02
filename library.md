@@ -37,7 +37,9 @@ Documentaries, films, YouTube, podcasts, music.
 
 Essays, tutorials, portfolios, websites.
 
-*Nothing here yet.*
+- Douglass, Frederick. "Pictures and Progress: An Address Delivered in Boston, Massachusetts, on December 3, 1861." *Frederick Douglass Papers Project*, [frederickdouglasspapersproject.com/item/9106](https://frederickdouglasspapersproject.com/item/9106).
+  - **Why it's here:** Douglass on photography and what pictures can do for social progress.
+  - **Status:** Want to listen. No full audio reading found yet; use read-aloud on the text.
 
 
 ## People to study
